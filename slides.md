@@ -209,6 +209,8 @@ style: |
 This deck teaches agentic engineering. The audience is developers who are early in agentic development. Say who you are and how the session runs. Tell the room that the index slide lets you jump to any section and return.
 -->
 
+<script>if(/(vladistan\.com|github\.io)$/.test(location.hostname)){var g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtag/js?id=G-4KG00QCXJD';document.head.appendChild(g);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config','G-4KG00QCXJD')}</script>
+
 ---
 
 # Session Setup

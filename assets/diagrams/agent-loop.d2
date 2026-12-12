@@ -1,0 +1,15 @@
+*.style.fill: "#e9f2f8"
+*.style.stroke: "#0b3447"
+*.style.font-color: "#0b3447"
+(* -> *)[*].style.stroke: "#009edb"
+(* -> *)[*].style.font-color: "#0b3447"
+(* -> *)[*].style.stroke-width: 3
+direction: right
+
+read: "Read\ncontext" { style.font-size: 36 }
+call: "Tool\ncall" { style.font-size: 36 }
+result: "Tool\nresult" { style.font-size: 36 }
+
+read -> call
+call -> result
+result -> read: "repeat" { style.font-size: 36 }

@@ -1,0 +1,15 @@
+*.style.fill: "#e9f2f8"
+*.style.stroke: "#0b3447"
+*.style.font-color: "#0b3447"
+(* -> *)[*].style.stroke: "#009edb"
+(* -> *)[*].style.font-color: "#0b3447"
+(* -> *)[*].style.stroke-width: 3
+direction: right
+
+run: "Run\nchecks" { style.font-size: 36 }
+fix: "Fix the\nfailures" { style.font-size: 36 }
+done: "All pass:\ncommit" { style.font-size: 36 }
+
+run -> fix: "any fail" { style.font-size: 36 }
+fix -> run: "retry, max 3" { style.font-size: 36 }
+run -> done: "all pass" { style.font-size: 36 }

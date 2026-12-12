@@ -1,0 +1,10 @@
+slides-png/
+.DS_Store
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Third-party originals, kept local only
+assets/yegge-eight-stages.png
+assets/stages/stage-*.png

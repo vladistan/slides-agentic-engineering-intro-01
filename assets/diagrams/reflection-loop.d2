@@ -1,0 +1,16 @@
+*.style.fill: "#e9f2f8"
+*.style.stroke: "#0b3447"
+*.style.font-color: "#0b3447"
+(* -> *)[*].style.stroke: "#009edb"
+(* -> *)[*].style.font-color: "#0b3447"
+(* -> *)[*].style.stroke-width: 3
+direction: right
+
+lesson: "Lesson from\nthe session" { style.font-size: 36 }
+agent: "reflect-agent" { style.font-size: 36 }
+pattern: "Rule in a\npattern" { style.font-size: 36 }
+next: "Next session\nreads it" { style.font-size: 36 }
+
+lesson -> agent
+agent -> pattern
+pattern -> next

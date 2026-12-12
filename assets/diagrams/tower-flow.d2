@@ -1,0 +1,14 @@
+*.style.fill: "#e9f2f8"
+*.style.stroke: "#0b3447"
+*.style.font-color: "#0b3447"
+(* -> *)[*].style.stroke: "#009edb"
+(* -> *)[*].style.font-color: "#0b3447"
+(* -> *)[*].style.stroke-width: 3
+direction: right
+
+tavuk: "tavuk\n(coordinator)" { style.font-size: 36 }
+worker: "gatto or toro\n(worker)" { style.font-size: 36 }
+
+tavuk -> worker: "1. ASSIGN" { style.font-size: 36 }
+worker -> tavuk: "2. REPORT" { style.font-size: 36 }
+tavuk -> worker: "3. ACK" { style.font-size: 36 }

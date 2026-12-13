@@ -38,7 +38,6 @@ open: html
 
 # Remove build outputs
 clean:
-    rm -f index.html
     rm -rf slides-png/
 
 # Build index.html, commit it with any new asset, and push to GitHub Pages

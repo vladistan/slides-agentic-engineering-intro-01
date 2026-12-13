@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Build index.html, commit it with any newly referenced asset, and push.
+# Build index.html, commit it with slides.md and any new asset, and push.
 set -euo pipefail
 
 cd "$(dirname "$0")/.."
@@ -20,12 +20,12 @@ mapfile -t new_assets < <(
     done
 )
 
-paths=(index.html "${new_assets[@]+${new_assets[@]}}")
+paths=(slides.md index.html "${new_assets[@]+${new_assets[@]}}")
 
 git add -- "${paths[@]}"
 
 if git diff --cached --quiet; then
-  echo "publish: nothing to commit; index.html matches HEAD"
+  echo "publish: nothing to commit; slides.md and index.html match HEAD"
   exit 0
 fi
 
